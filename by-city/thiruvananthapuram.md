@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-11-30 11:46 UTC (2026-11-30 17:16 IST). Roles that close are removed at each run.
+- Generated 2026-12-01 04:50 UTC (2026-12-01 10:20 IST). Roles that close are removed at each run.
 - Years asked is shown only when the post states it. Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -22,7 +22,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead II - Software Engineering](https://www.asaitech.in/jobs/usource_68849/lead-ii-software-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68849) | Thiruvananthapuram | 5+ | 2026-11-25 |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead II - Software Engineering - Java](https://www.asaitech.in/jobs/usource_68618/lead-ii-software-engineering-java?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68618) | Thiruvananthapuram | 7+ | 2026-11-23 |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead II - Software Engineering - Python](https://www.asaitech.in/jobs/usource_68398/lead-ii-software-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68398) | Thiruvananthapuram | 6+ | 2026-11-18 |
-| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Java Engineer ID93313](https://www.asaitech.in/jobs/248544000264794825/senior-java-engineer-id93313?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000264794825) | Thiruvananthapuram | 4+ | 2026-11-04 (reopened 2026-11-28) |
 
 ### Frontend Engineering
 
@@ -34,7 +33,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role | Apply | Location | Years asked | First posted |
 | --- | --- | --- | --- | --- | --- |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - Software Engineering](https://www.asaitech.in/jobs/usource_69024/lead-i-software-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69024) | Thiruvananthapuram | 8+ | 2026-11-30 |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead Python Fullstack Developer](https://www.asaitech.in/jobs/usource_68572/lead-python-fullstack-developer?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68572) | Thiruvananthapuram | 8+ | 2026-11-20 |
 | [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead Full Stack Engineer ID86301](https://www.asaitech.in/jobs/248544000265927938/lead-full-stack-engineer-id86301?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000265927938) | Thiruvananthapuram | 6+ | 2026-11-23 (reopened 2026-11-28) |
 
@@ -70,10 +68,11 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | --- | --- | --- | --- | --- | --- |
 | [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [TC-CS-CAOE- Cloud Security Devops-CSPM-Manager](https://www.asaitech.in/jobs/careers-ey-com_1461600533/tc-cs-caoe-cloud-security-devops-cspm-manager?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://careers.ey.com/ey/job/Trivandrum-TC-CS-CAOE-%C2%A0Cloud-Security-Devops-CSPM-Manager-KL-695581/1461600533/) | Thiruvananthapuram | 8+ | 2026-11-30 |
 | [Quest Global](https://www.asaitech.in/companies/quest-global-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Data Architect (AWS Cloud & Databricks)](https://www.asaitech.in/jobs/careers-quest-global-com_P-124989/data-architect-aws-cloud-databricks?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124989EXTERNALENGLOBAL/Data-Architect-AWS-Cloud-Databricks) | Thiruvananthapuram | 10+ | 2026-11-30 |
+| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Site Reliability Engineer – Agentic AI, MCP & GCP](https://www.asaitech.in/jobs/usource_69028/site-reliability-engineer-agentic-ai-gcp?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69028) | Thiruvananthapuram | 4+ | 2026-11-30 |
 | [guidehouse](https://www.asaitech.in/companies/guidehouse-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Infrastructure Engineer - DevOps](https://www.asaitech.in/jobs/a9ed8f51d5671001e818d27eb9b10000/infrastructure-engineer-devops?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Trivandrum/Infrastructure-Engineer---DevOps_46855) | Thiruvananthapuram | 4+ | 2026-11-27 |
 | [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [TechOps-CloudOps-Data Governance and Data Modelling Support Manager](https://www.asaitech.in/jobs/careers-ey-com_1460948233/techops-cloudops-data-governance-and-data-modelling-support-manager?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://careers.ey.com/ey/job/Trivandrum-TechOps-CloudOps-Data-Governance-and-Data-Modelling-Support-Manager-KL-695581/1460948233/) | Thiruvananthapuram | 10+ | 2026-11-26 |
 | Trenser | [Lead / Senior DevOps Engineer](https://www.asaitech.in/jobs/trenser_144707/lead-senior-devops-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://trenser.keka.com/careers/jobdetails/144707) | Thiruvananthapuram | 6+ | 2026-11-17 |
-| [Allianz](https://www.asaitech.in/companies/allianz-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Specialist-Workplace Services_DevOps Engineer_3508](https://www.asaitech.in/jobs/careers-allianz-com_108934/specialist-workplace-services-devops-engineer-3508?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://careers.allianz.com/global/en/job/AISAIPGB108934EXTERNALENGLOBAL/Specialist-Workplace-Services-DevOps-Engineer-3508) | Thiruvananthapuram | 5+ | 2026-10-27 (reopened 2026-11-16) |
+| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Mid-level/Senior DevOps Engineer ID97640](https://www.asaitech.in/jobs/248544000265939109/mid-level-senior-devops-engineer-id97640?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000265939109) | Thiruvananthapuram | 3+ | 2026-11-23 (reopened 2026-11-30) |
 
 ### Quality Engineering
 
@@ -90,12 +89,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role | Apply | Location | Years asked | First posted |
 | --- | --- | --- | --- | --- | --- |
 | RM Education | [Dotnet FullStack Developer](https://www.asaitech.in/jobs/rm_3868/dotnet-fullstack-developer?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://careers.rm.com/careers-home/jobs/3868) | Thiruvananthapuram | 2+ | 2026-11-27 |
-
-### Mobile Engineering
-
-| Company | Role | Apply | Location | Years asked | First posted |
-| --- | --- | --- | --- | --- | --- |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - Software Engineering - Android dev](https://www.asaitech.in/jobs/usource_68311/lead-i-software-engineering-android-dev?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68311) | Thiruvananthapuram |  | 2026-11-17 |
 
 ### Data Engineering
 
@@ -116,6 +109,8 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role | Apply | Location | Years asked | First posted |
 | --- | --- | --- | --- | --- | --- |
+| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Azure SQL Database Administrator](https://www.asaitech.in/jobs/usource_68808/azure-sql-database-administrator?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68808) | Thiruvananthapuram | 2+ | 2026-11-25 |
+| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead II - Software Engineering - .Net Azure](https://www.asaitech.in/jobs/usource_68809/lead-ii-software-engineering-net-azure?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68809) | Thiruvananthapuram |  | 2026-11-25 |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - DevOps Engineering - SRE DevOps/Platform Engineer](https://www.asaitech.in/jobs/usource_68531/lead-i-devops-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68531) | Thiruvananthapuram |  | 2026-11-19 |
 
 ### Security Engineering
