@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-07 03:42 UTC (2026-12-07 09:12 IST). Roles that close are removed at each run.
+- Generated 2026-12-07 07:42 UTC (2026-12-07 13:12 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -50,7 +50,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Innefu Labs](https://www.asaitech.in/companies/innefu-labs-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [AI/ML & Data Engineer](https://www.asaitech.in/jobs/215270000001074085/ai-ml-data-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://innefu.zohorecruit.in/jobs/Careers/215270000001074085) | New Delhi | 2026-12-02 |
-| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Consultant \| Snowflake \| Delhi \| Engineering \| Data Modernization & Migration](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_60608444/consultant-snowflake-delhi-engineering-data-modernization-migration?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-7 yrs) | [Apply](https://southasiacareers.deloitte.com/job/Delhi-Consultant-Snowflake-Delhi-Engineering-Data-Modernization-&-Migration/60608444/) | New Delhi | 2026-10-12 (reopened 2026-12-04) |
 
 ### Machine Learning and AI
 
@@ -72,6 +71,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Deputy Manager \| CISA \| Delhi \| Cyber Strategy & Transformation](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_62134244/deputy-manager-cisa-delhi-cyber-strategy-transformation?utm_source=github&utm_medium=list&utm_campaign=by-city) (Senior) | [Apply](https://southasiacareers.deloitte.com/job/Delhi-Deputy-Manager-CISA-Delhi-Cyber-Strategy-&-Transformation/62134244/) | New Delhi | 2026-12-07 |
 | [Amantya Technologies](https://www.asaitech.in/companies/amantya-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Engineer - Security](https://www.asaitech.in/jobs/amantya_96870/senior-engineer-security?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://amantya.keka.com/careers/jobdetails/96870) | New Delhi | 2026-11-30 |
 | [Bahwan CyberTek](https://www.asaitech.in/companies/bahwan-cybertek-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Cyber Threat Analyst](https://www.asaitech.in/jobs/bahwancybertek_926090/cyber-threat-analyst?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://bahwancybertek.ripplehire.com/candidate/?token=ncskoGgjoqYnuqre7tUl&source=CAREERSITE#detail/job/926090) | New Delhi | 2026-11-27 |
 | 3i Infotech | [Network & Cyber Security Specialist](https://www.asaitech.in/jobs/3icareers_3I_N-CSS_1934167/network-cyber-security-specialist?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://3icareers.peoplestrong.com/job/detail/3I_N-CSS_1934167) | New Delhi | 2026-11-27 |

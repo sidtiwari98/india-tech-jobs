@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-07 03:42 UTC (2026-12-07 09:12 IST). Roles that close are removed at each run.
+- Generated 2026-12-07 07:42 UTC (2026-12-07 13:12 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -26,6 +26,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| CTeBS | [Senior Software Engineer](https://www.asaitech.in/jobs/classic_99385/senior-software-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (5-8 yrs) | [Apply](https://classic.keka.com/careers/jobdetails/99385) | Kochi | 2026-12-07 |
 | [Arthur J. Gallagher & Co.](https://www.asaitech.in/companies/arthur-j-gallagher-co-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Application Developer Senior](https://www.asaitech.in/jobs/ajg_62025/application-developer-senior?utm_source=github&utm_medium=list&utm_campaign=by-city) (5+ yrs) | [Apply](https://jobs.ajg.com/careers-home/jobs/62025) | Kochi | 2026-12-04 |
 | [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Dotnet Fullstack Developer- Assistant Director](https://www.asaitech.in/jobs/careers-ey-com_1463364433/dotnet-fullstack-developer-assistant-director?utm_source=github&utm_medium=list&utm_campaign=by-city) (10+ yrs) | [Apply](https://careers.ey.com/ey/job/Kochi-Dotnet-Fullstack-Developer-Assistant-Director-KL-682303/1463364433/) | Kochi | 2026-12-04 |
 | [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Dotnet Fullstack Developer- Senior Associate](https://www.asaitech.in/jobs/careers-ey-com_1463364933/dotnet-fullstack-developer-senior-associate?utm_source=github&utm_medium=list&utm_campaign=by-city) (9+ yrs) | [Apply](https://careers.ey.com/ey/job/Kochi-Dotnet-Fullstack-Developer-Senior-Associate-KL-682303/1463364933/) | Kochi | 2026-12-04 |
@@ -39,6 +40,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Data Solutions Platform Specialist](https://www.asaitech.in/jobs/careers-ey-com_1463705633/data-solutions-platform-specialist?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://careers.ey.com/ey/job/Kochi-Data-Solutions-Platform-Specialist-KL-682303/1463705633/) | Kochi | 2026-12-07 |
 | [Wipro](https://www.asaitech.in/companies/wipro-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [DEVELOPER L3 - Snowflake Data Engineering](https://www.asaitech.in/jobs/careers-wipro-com_224288/developer-l3-snowflake-data-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://careers.wipro.com/job/DEVELOPER-L3/224288-en_US) | Kochi | 2026-12-07 |
 | [Arthur J. Gallagher & Co.](https://www.asaitech.in/companies/arthur-j-gallagher-co-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Data Engineer](https://www.asaitech.in/jobs/ajg_61776/data-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://jobs.ajg.com/careers-home/jobs/61776) | Kochi | 2026-12-02 |
 | [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Data Engineering and Analytics Sr Specialist](https://www.asaitech.in/jobs/careers-ey-com_1461998633/data-engineering-and-analytics-sr-specialist?utm_source=github&utm_medium=list&utm_campaign=by-city) (12+ yrs) | [Apply](https://careers.ey.com/ey/job/Kochi-Data-Engineering-and-Analytics-Sr-Specialist-KL-682303/1461998633/) | Kochi | 2026-12-01 |
@@ -57,7 +59,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [Wipro](https://www.asaitech.in/companies/wipro-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [LEAD ADMINISTRATOR L1 - Google Cloud Admin](https://www.asaitech.in/jobs/careers-wipro-com_224176/lead-administrator-l1-google-cloud-admin?utm_source=github&utm_medium=list&utm_campaign=by-city) (5-8 yrs) | [Apply](https://careers.wipro.com/job/LEAD-ADMINISTRATOR-L1/224176-en_US) | Kochi | 2026-12-07 |
 | [Sioniq](https://www.asaitech.in/companies/sioniq-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Associate Product Support Engineer (Fresher)](https://www.asaitech.in/jobs/sioniq_172640/associate-product-support-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://sioniq.keka.com/careers/jobdetails/172640) | Kochi | 2026-12-03 |
 | [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior DevOps Engineer ID98058](https://www.asaitech.in/jobs/248544000266724961/senior-devops-engineer-id98058?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000266724961) | Kochi | 2026-12-03 |
 | [Milestone Technologies](https://www.asaitech.in/companies/milestone-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior JIRA Cloud Engineer - (NPW)](https://www.asaitech.in/jobs/covestic2_14662/senior-jira-cloud-engineer-npw?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=COVESTIC2&cws=37&rid=14662) | Kochi | 2026-12-01 |
