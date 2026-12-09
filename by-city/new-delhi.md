@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-09 02:53 UTC (2026-12-09 08:23 IST). Roles that close are removed at each run.
+- Generated 2026-12-09 07:05 UTC (2026-12-09 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -99,3 +99,9 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | hsquare | [Mobile App Developer SDE- I](https://www.asaitech.in/jobs/hsquare_173208/mobile-app-developer-sde-i?utm_source=github&utm_medium=list&utm_campaign=by-city) (1+ yrs) | [Apply](https://hsquare.keka.com/careers/jobdetails/173208) | New Delhi | 2026-12-08 |
+
+### Security Engineering
+
+| Company | Role (years asked) | Apply | Location | First posted |
+| --- | --- | --- | --- | --- |
+| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Executive \| ISO:27001 \| Delhi \| Cyber Strategy & Transformation](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_62023644/senior-executive-iso-27001-delhi-cyber-strategy-transformation?utm_source=github&utm_medium=list&utm_campaign=by-city) (1+ yrs) | [Apply](https://southasiacareers.deloitte.com/job/Delhi-Senior-Executive-ISO27001-Delhi-Cyber-Strategy-&-Transformation/62023644/) | New Delhi | 2026-12-02 |

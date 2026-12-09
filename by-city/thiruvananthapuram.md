@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-09 02:53 UTC (2026-12-09 08:23 IST). Roles that close are removed at each run.
+- Generated 2026-12-09 07:05 UTC (2026-12-09 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -56,7 +56,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [DE-ET-Full Stack Architect with AI - Cloud](https://www.asaitech.in/jobs/careers-ey-com_1464116833/de-et-full-stack-architect-with-ai-cloud?utm_source=github&utm_medium=list&utm_campaign=by-city) (8+ yrs) | [Apply](https://careers.ey.com/ey/job/Trivandrum-DE-ET-Full-Stack-Architect-with-AI-Cloud-KL-695581/1464116833/) | Thiruvananthapuram | 2026-12-08 |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [ML Engineer I](https://www.asaitech.in/jobs/usource_69289/ml-engineer-i?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-8 yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69289) | Thiruvananthapuram | 2026-12-02 |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [ML Engineer I - AI Governance; Agentic AI; FACETS; Python](https://www.asaitech.in/jobs/usource_69106/ml-engineer-i-ai-governance-agentic-ai-facets-python?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-8 yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69106) | Thiruvananthapuram | 2026-12-01 |
 | [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead Artificial Intelligence Engineer ID87377](https://www.asaitech.in/jobs/248544000265601747/lead-artificial-intelligence-engineer-id87377?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000265601747) | Thiruvananthapuram | 2026-11-17 (reopened 2026-12-07) |
@@ -93,16 +92,9 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - DevOps Engineering](https://www.asaitech.in/jobs/usource_69383/lead-i-devops-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69383) | Thiruvananthapuram | 2026-12-03 |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [IT Change & Compliance Specialist --Lead II - Cloud Infrastructure Services](https://www.asaitech.in/jobs/usource_69034/it-change-compliance-specialist-lead-ii-cloud-infrastructure-services?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69034) | Thiruvananthapuram | 2026-11-30 |
 
 ### Security Engineering
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Analyst I - Information Security(WAF)](https://www.asaitech.in/jobs/usource_68867/analyst-i-information-security-waf?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/68867) | Thiruvananthapuram | 2026-11-26 |
-
-### Quality Engineering
-
-| Company | Role (years asked) | Apply | Location | First posted |
-| --- | --- | --- | --- | --- |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Tester III - Software Testing- Facets + Automation](https://www.asaitech.in/jobs/usource_69536/tester-iii-software-testing-facets-automation?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-7 yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69536) | Thiruvananthapuram | 2026-12-08 |
