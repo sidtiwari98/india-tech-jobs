@@ -7,13 +7,19 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-10 09:06 UTC (2026-12-10 14:36 IST). Roles that close are removed at each run.
+- Generated 2026-12-11 07:05 UTC (2026-12-11 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
 [All cities](README.md) | [All lists](../README.md)
 
 ## 3+ years
+
+### Backend Engineering
+
+| Company | Role (years asked) | Apply | Location | First posted |
+| --- | --- | --- | --- | --- |
+| [Infocusp Innovations](https://www.asaitech.in/companies/infocusp-innovations-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Backend Engineer — GCP & DevOps](https://www.asaitech.in/jobs/218338000002136301/senior-backend-engineer-gcp-devops?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://infocusp.zohorecruit.in/jobs/Careers/218338000002136301) | Ahmedabad | 2026-12-09 |
 
 ### Frontend Engineering
 
@@ -29,14 +35,12 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | [Trading Technologies](https://www.asaitech.in/companies/trading-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Full-Stack Engineer – (React / TypeScript / Python / Snowflake)](https://www.asaitech.in/jobs/tradingtechnologies_630050/senior-full-stack-engineer-react-typescript-python-snowflake?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://tradingtechnologies.pinpointhq.com/en/postings/7e1d33eb-f11d-48ac-8e13-f25e3ae6a115) | Ahmedabad | 2026-12-02 |
 | [Linearloop](https://www.asaitech.in/companies/linearloop-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Full-Stack Developer – Architecture & AI](https://www.asaitech.in/jobs/linearloop_172530/senior-full-stack-developer-architecture-ai?utm_source=github&utm_medium=list&utm_campaign=by-city) (7+ yrs) | [Apply](https://linearloop.keka.com/careers/jobdetails/172530) | Ahmedabad | 2026-12-02 |
 | ProductSquads | [Principal Software Engineer/ Solution Architect](https://www.asaitech.in/jobs/productsquads_98537/principal-software-engineer-solution-architect?utm_source=github&utm_medium=list&utm_campaign=by-city) (8+ yrs) | [Apply](https://productsquads.keka.com/careers/jobdetails/98537) | Ahmedabad | 2026-11-30 |
-| [HCLTech](https://www.asaitech.in/companies/hcltech-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Microsoft Full Stack Technical Lead - Angular](https://www.asaitech.in/jobs/careers-hcltech-com_180986/microsoft-full-stack-technical-lead-angular?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://careers.hcltech.com/job/Microsoft-Full-Stack-Technical-Lead-Angular/180986-en_US) | Ahmedabad | 2026-10-14 (reopened 2026-12-08) |
 
 ### Data Engineering
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Manager \| Snowflake + DBT \| Delhi, Mum, Hyd, Pune \| Engineering \| Data Modernization & Migration](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_62206644/manager-snowflake-dbt-delhi-mum-hyd-pune-engineering-data-modernization-migration?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-10 yrs) | [Apply](https://southasiacareers.deloitte.com/job/Ahmedabad-Manager-Snowflake-%2B-DBT-Delhi%2C-Mum%2C-Hyd%2C-Pune-Engineering-Data-Modernization-&-Migration/62206644/) | Ahmedabad | 2026-12-09 |
-| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Consultant \| Snowflake \| Mum, Delhi, Hyd, Pune \| Engineering \| Data Modernization & Migration](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_62207044/senior-consultant-snowflake-mum-delhi-hyd-pune-engineering-data-modernization-migration?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-10 yrs) | [Apply](https://southasiacareers.deloitte.com/job/Ahmedabad-Senior-Consultant-Snowflake-Mum%2C-Delhi%2C-Hyd%2C-Pune-Engineering-Data-Modernization-&-Migration/62207044/) | Ahmedabad | 2026-12-09 |
 | [Anblicks](https://www.asaitech.in/companies/anblicks-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Sr. Data Engineer](https://www.asaitech.in/jobs/anblicks_171521/sr-data-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Senior) | [Apply](https://anblicks.keka.com/careers/jobdetails/171521) | Ahmedabad | 2026-12-02 |
 
 ### Machine Learning and AI
@@ -53,7 +57,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | --- | --- | --- | --- | --- |
 | AiVantage | [System Administrator](https://www.asaitech.in/jobs/aivantage_88053/system-administrator?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://aivantage.keka.com/careers/jobdetails/88053) | Ahmedabad | 2026-12-09 |
 | [Trading Technologies](https://www.asaitech.in/companies/trading-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Platform Engineer (AWS/Python/Snowflake)](https://www.asaitech.in/jobs/tradingtechnologies_630066/senior-platform-engineer-aws-python-snowflake?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://tradingtechnologies.pinpointhq.com/en/postings/9bdae7f0-508a-4298-9031-018e881387f8) | Ahmedabad | 2026-12-02 |
-| [Infrassist Technologies](https://www.asaitech.in/companies/infrassist-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Cloud Engineer (POD L2)](https://www.asaitech.in/jobs/infrassist_152530/cloud-engineer-pod-l2?utm_source=github&utm_medium=list&utm_campaign=by-city) (5-8 yrs) | [Apply](https://infrassist.keka.com/careers/jobdetails/152530) | Ahmedabad | 2026-11-26 |
 | [Trading Technologies](https://www.asaitech.in/companies/trading-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Platform Engineer](https://www.asaitech.in/jobs/tradingtechnologies_627751/platform-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://tradingtechnologies.pinpointhq.com/en/postings/34623b51-aaba-4780-aa69-90538b27b146) | Ahmedabad | 2026-11-30 (reopened 2026-12-04) |
 
 ### Security Engineering
@@ -96,7 +99,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [Linearloop](https://www.asaitech.in/companies/linearloop-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [AI/ML Developer (Junior)](https://www.asaitech.in/jobs/linearloop_173361/ai-ml-developer-junior?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://linearloop.keka.com/careers/jobdetails/173361) | Ahmedabad | 2026-12-09 |
 | WonderBotz | [Junior AI Engineer](https://www.asaitech.in/jobs/wonderbotz_RbPIL43iH6/junior-ai-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (0-3 yrs) | [Apply](https://wonderbotz.applytojob.com/apply/RbPIL43iH6/Junior-AI-Engineer) | Ahmedabad | 2026-09-18 (reopened 2026-11-29) |
 
 ### Security Engineering
@@ -112,4 +114,3 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Webito Infotech | [QA Analyst](https://www.asaitech.in/jobs/webito_172415/qa-analyst?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-5 yrs) | [Apply](https://webito.keka.com/careers/jobdetails/172415) | Ahmedabad | 2026-12-02 |
 | inheritx | [Jr. QA Engineer (Manual + Automation)](https://www.asaitech.in/jobs/162088/jr-qa-engineer-manual-automation?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://inheritx.keka.com/careers/jobdetails/162088) | Ahmedabad | 2026-09-21 (reopened 2026-12-09) |
 | Webito Infotech | [Junior QA Analyst](https://www.asaitech.in/jobs/webito_171193/junior-qa-analyst?utm_source=github&utm_medium=list&utm_campaign=by-city) (1-2 yrs) | [Apply](https://webito.keka.com/careers/jobdetails/171193) | Ahmedabad | 2026-11-21 (reopened 2026-12-01) |
-| Spectra Technovision | [Jr. QA Engineer](https://www.asaitech.in/jobs/133540000005299093/jr-qa-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://spectra-vision.zohorecruit.in/jobs/Careers/133540000005299093) | Ahmedabad | 2026-11-05 (reopened 2026-11-26) |
