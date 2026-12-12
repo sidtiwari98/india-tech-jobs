@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-11 07:05 UTC (2026-12-11 12:35 IST). Roles that close are removed at each run.
+- Generated 2026-12-12 07:05 UTC (2026-12-12 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -40,13 +40,13 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Manager \| Snowflake + DBT \| Delhi, Mum, Hyd, Pune \| Engineering \| Data Modernization & Migration](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_62206644/manager-snowflake-dbt-delhi-mum-hyd-pune-engineering-data-modernization-migration?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-10 yrs) | [Apply](https://southasiacareers.deloitte.com/job/Ahmedabad-Manager-Snowflake-%2B-DBT-Delhi%2C-Mum%2C-Hyd%2C-Pune-Engineering-Data-Modernization-&-Migration/62206644/) | Ahmedabad | 2026-12-09 |
 | [Anblicks](https://www.asaitech.in/companies/anblicks-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Sr. Data Engineer](https://www.asaitech.in/jobs/anblicks_171521/sr-data-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Senior) | [Apply](https://anblicks.keka.com/careers/jobdetails/171521) | Ahmedabad | 2026-12-02 |
 
 ### Machine Learning and AI
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [eSparkBiz](https://www.asaitech.in/companies/esparkbiz-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [AI/ML Engineer (Q-4 -2026)](https://www.asaitech.in/jobs/10040000016483260/ai-ml-engineer-q-4-2026?utm_source=github&utm_medium=list&utm_campaign=by-city) (5+ yrs) | [Apply](https://esparkinfo.zohorecruit.in/jobs/Careers/10040000016483260) | Ahmedabad | 2026-12-11 |
 | [E2M Solutions](https://www.asaitech.in/companies/e2m-solutions-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Web AI Engineer](https://www.asaitech.in/jobs/e2msolutions_99167/web-ai-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (13+ yrs) | [Apply](https://e2msolutions.keka.com/careers/jobdetails/99167) | Ahmedabad | 2026-12-04 |
 | [Anblicks](https://www.asaitech.in/companies/anblicks-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior / Lead MLOps Engineer (Snowflake)](https://www.asaitech.in/jobs/anblicks_171897/senior-lead-mlops-engineer-snowflake?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://anblicks.keka.com/careers/jobdetails/171897) | Ahmedabad | 2026-12-03 |
 | [Trading Technologies](https://www.asaitech.in/companies/trading-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior AI Engineer – TCA Teammate](https://www.asaitech.in/jobs/tradingtechnologies_630084/senior-ai-engineer-tca-teammate?utm_source=github&utm_medium=list&utm_campaign=by-city) (5+ yrs) | [Apply](https://tradingtechnologies.pinpointhq.com/en/postings/688436fe-7151-4de6-a585-e90e31baef54) | Ahmedabad | 2026-12-02 |
@@ -64,8 +64,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Infrassist Technologies](https://www.asaitech.in/companies/infrassist-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Network & Security Engineer](https://www.asaitech.in/jobs/infrassist_136312/network-security-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://infrassist.keka.com/careers/jobdetails/136312) | Ahmedabad | 2026-12-04 |
-| [Bacancy](https://www.asaitech.in/companies/bacancy-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Cyber Security Engineer – AWS Security Architect](https://www.asaitech.in/jobs/bacancy_172525/cyber-security-engineer-aws-security-architect?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-6 yrs) | [Apply](https://bacancy.keka.com/careers/jobdetails/172525) | Ahmedabad | 2026-12-02 |
-| [Tata Teleservices](https://www.asaitech.in/companies/tata-teleservices-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Cybersecurity - Business Development Manager](https://www.asaitech.in/jobs/fa-evmm-saasfaprod1-cx_2142/cybersecurity-business-development-manager?utm_source=github&utm_medium=list&utm_campaign=by-city) (8-15 yrs) | [Apply](https://fa-evmm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2142) | Ahmedabad | 2026-11-27 |
+| [Bacancy](https://www.asaitech.in/companies/bacancy-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Cyber Security Engineer](https://www.asaitech.in/jobs/bacancy_172525/cyber-security-engineer-aws-security-architect?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-6 yrs) | [Apply](https://bacancy.keka.com/careers/jobdetails/172525) | Ahmedabad | 2026-12-02 |
 
 ### Quality Engineering
 
@@ -106,6 +105,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Wipro](https://www.asaitech.in/companies/wipro-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [CYBER SECURITY ANALYST L2 - Checkpoint Firewalls and VPN](https://www.asaitech.in/jobs/careers-wipro-com_224456/cyber-security-analyst-l2-checkpoint-firewalls-and-vpn?utm_source=github&utm_medium=list&utm_campaign=by-city) (1-3 yrs) | [Apply](https://careers.wipro.com/job/CYBER-SECURITY-ANALYST-L2/224456-en_US) | Ahmedabad | 2026-12-08 |
+| [eInfochips](https://www.asaitech.in/companies/einfochips-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Engineer_ Cyber Security](https://www.asaitech.in/jobs/fd8a35c48c5b10008f45056150610000/associate-enginer-cyber-security?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://arrow.wd1.myworkdayjobs.com/ec/job/Ahmedabad-India/Associate-Enginer--Cyber-Security_R246412) | Ahmedabad | 2026-11-30 (reopened 2026-12-11) |
 
 ### Quality Engineering
 
