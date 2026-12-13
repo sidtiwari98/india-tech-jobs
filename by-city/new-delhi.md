@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-12 07:05 UTC (2026-12-12 12:35 IST). Roles that close are removed at each run.
+- Generated 2026-12-13 13:08 UTC (2026-12-13 18:38 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -21,6 +21,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | --- | --- | --- | --- | --- |
 | [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Consultant \| Java Springboot Backend \| Delhi \| Engineering \| Platform Development & Integrati](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_62236644/senior-consultant-java-springboot-backend-delhi-engineering-platform-development-integrati?utm_source=github&utm_medium=list&utm_campaign=by-city) (6-8 yrs) | [Apply](https://southasiacareers.deloitte.com/job/Delhi-Senior-Consultant-Java-Springboot-Backend-Delhi-Engineering-Platform-Development-&-Integrati/62236644/) | New Delhi | 2026-12-09 |
 | [Amantya Technologies](https://www.asaitech.in/companies/amantya-technologies-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Software Engineer-Java Backend Stack](https://www.asaitech.in/jobs/amantya_96873/software-engineer-java-backend-stack?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://amantya.keka.com/careers/jobdetails/96873) | New Delhi | 2026-11-30 |
+| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Java Developer ID90127](https://www.asaitech.in/jobs/248544000266562271/senior-java-developer-id90127?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000266562271) | New Delhi | 2026-12-01 (reopened 2026-12-12) |
 | [sarvam](https://www.asaitech.in/companies/sarvam-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Software Development Engineer 2](https://www.asaitech.in/jobs/86ae80f8-b7eb-43a4-afde-fef58e77e23e/software-development-engineer-2?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e) | New Delhi | 2026-04-17 (reopened 2026-12-08) |
 
 ### Frontend Engineering
@@ -34,11 +35,8 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Full Stack Engineer $1000 USD Sign-on Bonus ID69805](https://www.asaitech.in/jobs/248544000266972763/full-stack-engineer-1000-usd-sign-on-bonus-id69805?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000266972763) | New Delhi | 2026-12-07 |
 | [Encardio Rite](https://www.asaitech.in/companies/encardio-rite-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Full Stack Junior UI/UX](https://www.asaitech.in/jobs/encardio_5946/full-stack-junior-ui-ux?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://encardio.keka.com/careers/jobdetails/5946) | New Delhi | 2026-12-01 |
 | Adaan Digital | [Senior Full Stack Developer](https://www.asaitech.in/jobs/adaan_148911/senior-full-stack-developer?utm_source=github&utm_medium=list&utm_campaign=by-city) (5+ yrs) | [Apply](https://adaan.keka.com/careers/jobdetails/148911) | New Delhi | 2026-12-01 |
-| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Full Stack Engineer ID85606](https://www.asaitech.in/jobs/248544000265941391/senior-full-stack-engineer-id85606?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000265941391) | New Delhi | 2026-11-23 (reopened 2026-12-11) |
-| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Consultant \| Full-Stack Developer, JAVA \| Delhi \| Operations, Industry & Domain Solutions \| D](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_60775344/senior-consultant-full-stack-developer-java-delhi-operations-industry-domain-solutions-d?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://southasiacareers.deloitte.com/job/Delhi-Senior-Consultant-Full-Stack-Developer%2C-JAVA-Delhi-Operations%2C-Industry-&-Domain-Solutions-D/60775344/) | New Delhi | 2026-10-16 (reopened 2026-12-08) |
 
 ### Data Engineering
 

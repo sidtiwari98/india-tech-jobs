@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-12 07:05 UTC (2026-12-12 12:35 IST). Roles that close are removed at each run.
+- Generated 2026-12-13 13:08 UTC (2026-12-13 18:38 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -20,6 +20,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Infocusp Innovations](https://www.asaitech.in/companies/infocusp-innovations-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Backend Engineer — GCP & DevOps](https://www.asaitech.in/jobs/218338000002136301/senior-backend-engineer-gcp-devops?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://infocusp.zohorecruit.in/jobs/Careers/218338000002136301) | Ahmedabad | 2026-12-09 |
+| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Java Developer ID90127](https://www.asaitech.in/jobs/248544000266560632/senior-java-developer-id90127?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000266560632) | Ahmedabad | 2026-12-01 (reopened 2026-12-12) |
 
 ### Frontend Engineering
 
@@ -93,12 +94,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | [SiFive](https://www.asaitech.in/companies/sifive-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Staff Design Verification Engineer – Coherent Interconnect](https://www.asaitech.in/jobs/584fe211f47a1001cf0fc633890e0000/staff-design-verification-engineer-coherent-interconnect?utm_source=github&utm_medium=list&utm_campaign=by-city) (7+ yrs) | [Apply](https://sifive.wd1.myworkdayjobs.com/sifivecareers/job/Ahmedabad-India/Staff-Design-Verification-Engineer---Coherent-Interconnect_R-101212) | Ahmedabad | 2026-12-03 |
 
 ## 0 to 2 years
-
-### Machine Learning and AI
-
-| Company | Role (years asked) | Apply | Location | First posted |
-| --- | --- | --- | --- | --- |
-| WonderBotz | [Junior AI Engineer](https://www.asaitech.in/jobs/wonderbotz_RbPIL43iH6/junior-ai-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (0-3 yrs) | [Apply](https://wonderbotz.applytojob.com/apply/RbPIL43iH6/Junior-AI-Engineer) | Ahmedabad | 2026-09-18 (reopened 2026-11-29) |
 
 ### Security Engineering
 

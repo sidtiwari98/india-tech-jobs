@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Remote roles are 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-12 07:05 UTC (2026-12-12 12:35 IST). Roles that close are removed at each run.
+- Generated 2026-12-13 13:08 UTC (2026-12-13 18:38 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -69,6 +69,8 @@ The same roles as the role family pages, grouped here by city. Remote roles are 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| Singular | [Content and AI Builder](https://www.asaitech.in/jobs/190fb488-cb06-4c49-a396-8e0ce99ef7f0/content-and-ai-builder?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://jobs.ashbyhq.com/singular/190fb488-cb06-4c49-a396-8e0ce99ef7f0) | Remote | 2026-12-13 |
+| Synthlane | [AI Engineer](https://www.asaitech.in/jobs/193311000001991092/ai-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://synthlane.zohorecruit.in/jobs/Careers/193311000001991092) | Remote | 2026-12-13 |
 | [NewRocket](https://www.asaitech.in/companies/newrocket-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [ServiceNow Solution Architect - Agentic AI](https://www.asaitech.in/jobs/6288959004/servicenow-solution-architect-agentic-ai?utm_source=github&utm_medium=list&utm_campaign=by-city) (8+ yrs) | [Apply](https://www.newrocket.com/careers/job?gh_jid=6288959004&gh_jid=6288959004) | Remote | 2026-12-11 |
 | ShipBob, Inc. | [AI Product Builder Lead - Transportation Technologies](https://www.asaitech.in/jobs/4753399005/ai-product-builder-lead-transportation-technologies?utm_source=github&utm_medium=list&utm_campaign=by-city) (9+ yrs) | [Apply](https://job-boards.greenhouse.io/shipbobinc/jobs/4753399005) | Remote | 2026-12-10 |
 | [JoVE](https://www.asaitech.in/companies/jove-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior AI Search & GEO Growth Specialist](https://www.asaitech.in/jobs/6264351/senior-ai-search-geo-growth-specialist?utm_source=github&utm_medium=list&utm_campaign=by-city) (7+ yrs) | [Apply](https://apply.workable.com/jove/j/0AC05ACE62/) | Remote | 2026-12-10 |
@@ -115,7 +117,7 @@ The same roles as the role family pages, grouped here by city. Remote roles are 
 | --- | --- | --- | --- | --- |
 | [Gruve](https://www.asaitech.in/companies/gruve-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [L3 Senior System Administrator (Infrastructure & Security Operations)](https://www.asaitech.in/jobs/5506183008/l3-senior-system-administrator-infrastructure-security-operations?utm_source=github&utm_medium=list&utm_campaign=by-city) (8-10 yrs) | [Apply](https://gruve.ai/careers/?gh_jid=5506183008) | Remote | 2026-12-11 |
 | [NeuraFlash, Part of Accenture](https://www.asaitech.in/companies/neuraflash-part-of-accenture-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [AWS Solution Architect](https://www.asaitech.in/jobs/6288520004/aws-solution-architect?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://job-boards.greenhouse.io/neuraflash/jobs/6288520004) | Remote | 2026-12-10 |
-| [Lingaro](https://www.asaitech.in/companies/lingaro-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior DevOps Engineer](https://www.asaitech.in/jobs/1e47886c-bc1c-4000-bb21-fcd99ee78e2e/senior-devops-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://jobs.lever.co/lingarogroup/1e47886c-bc1c-4000-bb21-fcd99ee78e2e) | Remote | 2026-12-10 |
+| [Lingaro](https://www.asaitech.in/companies/lingaro-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Cloud DevOps Engineer](https://www.asaitech.in/jobs/1e47886c-bc1c-4000-bb21-fcd99ee78e2e/senior-devops-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://jobs.lever.co/lingarogroup/1e47886c-bc1c-4000-bb21-fcd99ee78e2e) | Remote | 2026-12-10 |
 | [Rackspace](https://www.asaitech.in/companies/rackspace-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Azure Cloud Engineer IV (EMEA shift)](https://www.asaitech.in/jobs/8ef03a21e86010018539b49765b30000/azure-cloud-engineer-iv-emea-shift?utm_source=github&utm_medium=list&utm_campaign=by-city) (10+ yrs) | [Apply](https://rackspace.wd1.myworkdayjobs.com/External/job/IND-Work-from-Home-Gurgaon/Azure-Cloud-Engineer-IV--EMEA-shift-_R-24149-1) | Remote | 2026-12-10 |
 | Provenir Inc | [DevOps Engineer (EKS, Grafana, Kubernetes & Terraform)](https://www.asaitech.in/jobs/c05a9c4f-fbf9-471f-b069-a6514a370a39/devops-engineer-eks-grafana-kubernetes-terraform?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://jobs.ashbyhq.com/ProvenirInc/c05a9c4f-fbf9-471f-b069-a6514a370a39) | Remote | 2026-12-08 |
 | [First Advantage](https://www.asaitech.in/companies/first-advantage-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead Cloud Engineer](https://www.asaitech.in/jobs/46ab9250bb7f1000f70f181d077b0000/lead-cloud-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (8+ yrs) | [Apply](https://firstadvantage.wd5.myworkdayjobs.com/FirstAdvantage/job/IN_Bangalore_Virtual/Lead-Cloud-Engineer_R10708) | Remote | 2026-12-08 |
@@ -209,12 +211,6 @@ The same roles as the role family pages, grouped here by city. Remote roles are 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Twilio](https://www.asaitech.in/companies/twilio-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Technical Support Engineer 2](https://www.asaitech.in/jobs/8414242/technical-support-engineer-2?utm_source=github&utm_medium=list&utm_campaign=by-city) (2+ yrs) | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8414242) | Remote | 2026-12-02 |
-
-### Security Engineering
-
-| Company | Role (years asked) | Apply | Location | First posted |
-| --- | --- | --- | --- | --- |
-| [Sophos](https://www.asaitech.in/companies/sophos-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Threat Analyst Intern](https://www.asaitech.in/jobs/93b80bbf-f956-4710-a7db-054f49d4d084/threat-analyst-intern?utm_source=github&utm_medium=list&utm_campaign=by-city) (Internship) | [Apply](https://jobs.ashbyhq.com/sophos/93b80bbf-f956-4710-a7db-054f49d4d084) | Remote | 2026-12-11 |
 
 ### Quality Engineering
 
