@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-13 13:08 UTC (2026-12-13 18:38 IST). Roles that close are removed at each run.
+- Generated 2026-12-14 07:05 UTC (2026-12-14 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -70,8 +70,8 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [Arthur J. Gallagher & Co.](https://www.asaitech.in/companies/arthur-j-gallagher-co-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Associate Lead QA Engineer](https://www.asaitech.in/jobs/ajg_60427/associate-lead-qa-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Senior) | [Apply](https://jobs.ajg.com/careers-home/jobs/60427) | Kochi | 2026-12-14 |
 | Testing Mavens | [Test Engineer BI](https://www.asaitech.in/jobs/testingmavens_99535/test-engineer-bi?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-6 yrs) | [Apply](https://testingmavens.keka.com/careers/jobdetails/99535) | Kochi | 2026-12-08 |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Automation Test Lead](https://www.asaitech.in/jobs/careers-ey-com_1461634733/automation-test-lead?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://careers.ey.com/ey/job/Kochi-Automation-Test-Lead-KL-682303/1461634733/) | Kochi | 2026-11-30 |
 | [Arthur J. Gallagher & Co.](https://www.asaitech.in/companies/arthur-j-gallagher-co-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead SQA Engineer](https://www.asaitech.in/jobs/ajg_62312/lead-sqa-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (8+ yrs) | [Apply](https://jobs.ajg.com/careers-home/jobs/62312) | Kochi | 2026-11-20 (reopened 2026-12-12) |
 
 ## 0 to 2 years
@@ -87,6 +87,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - ML Engineering](https://www.asaitech.in/jobs/usource_69359/lead-i-ml-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69359) | Kochi | 2026-12-03 |
+| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead II - ML Engineering](https://www.asaitech.in/jobs/usource_69360/lead-ii-ml-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69360) | Kochi | 2026-12-03 |
 
 ### DevOps and Cloud Engineering
 

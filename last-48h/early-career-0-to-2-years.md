@@ -7,32 +7,20 @@ Internships, entry level roles, and roles that ask for up to 2 years.
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each section; the rest are counted below it.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-13 13:08 UTC (2026-12-13 18:38 IST). Roles that close are removed at each run.
+- Generated 2026-12-14 07:05 UTC (2026-12-14 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=last-48h).
 
 [All new roles](README.md) | [Full 14 day list](../early-career-0-to-2-years/README.md) | [All lists](../README.md)
 
-- [Backend Engineering](#backend-engineering) (1)
-- [Frontend Engineering](#frontend-engineering) (1)
-- [Full Stack Engineering](#full-stack-engineering) (4)
-- [Mobile Engineering](#mobile-engineering) (1)
-- [Data Engineering](#data-engineering) (1)
-- [Machine Learning and AI](#machine-learning-and-ai) (5)
-- [DevOps and Cloud Engineering](#devops-and-cloud-engineering) (4)
+- [Frontend Engineering](#frontend-engineering) (3)
+- [Full Stack Engineering](#full-stack-engineering) (3)
+- [Data Engineering](#data-engineering) (2)
+- [Machine Learning and AI](#machine-learning-and-ai) (4)
+- [DevOps and Cloud Engineering](#devops-and-cloud-engineering) (8)
 - [Security Engineering](#security-engineering) (2)
-- [Quality Engineering](#quality-engineering) (3)
-- [Hardware and Embedded](#hardware-and-embedded) (3)
-
-## Backend Engineering
-
-Also called: Backend Engineer, Software Development Engineer, Programmer Analyst / Associate, Module Lead, Java Developer, API Developer, Python Developer, Golang Engineer, SDE I / SDE II / SDE III, Node.js Developer, Member of Technical Staff, Backend Developer, Server-Side Engineer.
-
-| Company | Role (years asked) | Apply | Location | First posted |
-| --- | --- | --- | --- | --- |
-| [Impact Analytics](https://www.asaitech.in/companies/impact-analytics-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Software Engineer - Backend](https://www.asaitech.in/jobs/impactanalytics_41977/software-engineer-backend?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-3 yrs) | [Apply](https://impactanalytics.keka.com/careers/jobdetails/41977) | Bengaluru | 2026-11-21 (reopened 2026-12-11) |
-
-[Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
+- [Quality Engineering](#quality-engineering) (8)
+- [Hardware and Embedded](#hardware-and-embedded) (1)
 
 ## Frontend Engineering
 
@@ -40,6 +28,8 @@ Also called: Frontend Engineer, React Developer, UI Engineer, UI Developer, Angu
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [Light & Wonder](https://www.asaitech.in/companies/light-wonder-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Associate Front-end Engineer](https://www.asaitech.in/jobs/f86e0739ca261001e06e7f4e31cc0000/associate-front-end-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (0-1 yrs) | [Apply](https://lnw.wd5.myworkdayjobs.com/LightWonderExternalCareers/job/Pune-India/Associate-Front-end-Engineer_R323377) | Pune | 2026-12-14 |
+| [Optum](https://www.asaitech.in/companies/optum-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Associate Business Analyst- .Net Web Developer](https://www.asaitech.in/jobs/optum_104579203376/associate-business-analyst-net-web-developer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://careers.unitedhealthgroup.com/job/noida/associate-business-analyst-net-web-developer/34088/104579203376) | Noida | 2026-12-14 |
 | [Wipro](https://www.asaitech.in/companies/wipro-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [DEVELOPER L2 - Angular JS](https://www.asaitech.in/jobs/careers-wipro-com_225732/developer-l2-angular-js?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-3 yrs) | [Apply](https://careers.wipro.com/job/DEVELOPER-L2/225732-en_US) | Hyderabad | 2026-12-13 |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
@@ -50,20 +40,9 @@ Also called: Full Stack Engineer, MERN Stack Developer, MEAN Stack Developer, So
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [Ultraviolette](https://www.asaitech.in/companies/ultraviolette-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Software Engineer - Rust](https://www.asaitech.in/jobs/89246000010457210/software-engineer-rust?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://ultraviolette.zohorecruit.in/jobs/Careers/89246000010457210) | Bengaluru | 2026-12-13 |
 | [Infinite Locus](https://www.asaitech.in/companies/infinite-locus-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Full Stack Developer](https://www.asaitech.in/jobs/infinitelocus_155010/full-stack-developer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-5 yrs) | [Apply](https://infinitelocus.keka.com/careers/jobdetails/155010) | Gurgaon | 2026-12-12 |
-| [Tesco](https://www.asaitech.in/companies/tesco-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Software Development Engineer II](https://www.asaitech.in/jobs/careers-tesco-com_198953/software-development-engineer-ii?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://careers.tesco.com/en_GB/careers/JobDetail/Software-Development-Engineer-II/198953) | Bengaluru | 2026-08-05 (reopened 2026-12-11) |
-| [Roche](https://www.asaitech.in/companies/roche-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Full Stack Developer Submission Data and Content Generation & Reuse (AIDCG) - Pharma R&D](https://www.asaitech.in/jobs/careers-roche-com_202607-119670/full-stack-developer-submission-data-and-content-generation-reuse-aidcg-pharma-r-d?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-5 yrs) | [Apply](https://careers.roche.com/global/en/job/ROCHGLOBAL202607119670EXTERNALENGLOBAL/Full-Stack-Developer-Submission-Data-and-Content-Generation-Reuse-AIDCG-Pharma-R-D) | Hyderabad | 2026-11-11 (reopened 2026-12-11) |
-| [Itron](https://www.asaitech.in/companies/itron-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Software Engineer](https://www.asaitech.in/jobs/cf40b534b93b1000ad95f3a240cc0000/software-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-4 yrs) | [Apply](https://itron.wd5.myworkdayjobs.com/Itron/job/India-Bangalore/Software-Engineer_JR103126) | Bengaluru | 2026-11-23 (reopened 2026-12-11) |
-
-[Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
-
-## Mobile Engineering
-
-Also called: Mobile Engineer, Mobile App Developer, iOS Developer, Android Developer, Flutter Developer, React Native Developer, App Developer, Flutter Engineer, SDE, Mobile Application Developer.
-
-| Company | Role (years asked) | Apply | Location | First posted |
-| --- | --- | --- | --- | --- |
-| [Fortive](https://www.asaitech.in/companies/fortive-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Sr. Manager, Mobile Engineering](https://www.asaitech.in/jobs/ejta-cx1_11210/sr-manager-mobile-engineering?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-2 yrs) | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11210) | Bengaluru | 2026-11-03 (reopened 2026-12-11) |
+| [Accenture](https://www.asaitech.in/companies/accenture-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Packaged/SaaS Application Engineer - ServiceNow](https://www.asaitech.in/jobs/c7600773795b10010d99e7728d1a0001/packaged-saas-application-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Packaged-SaaS-Application-Engineer_ATCI-5744840-S2067054-1) | Bengaluru | 2026-09-01 (reopened 2026-12-14) |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
 
@@ -73,7 +52,8 @@ Also called: Data Engineer, Cloud Data Engineer, BI Engineer, Azure Data Enginee
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [Cargill](https://www.asaitech.in/companies/cargill-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Associate Data Engineer](https://www.asaitech.in/jobs/jobs-cargill-com_1379990457/associate-data-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://jobs.cargill.com/job/Bangalore-Associate-Data-Engineer-Karn-560087/1379990457/) | Bengaluru | 2026-12-12 |
+| [Mouser Electronics](https://www.asaitech.in/companies/mouser-electronics-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Junior Technical Data Engineer](https://www.asaitech.in/jobs/eabw-cx1_31565/junior-technical-data-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://eabw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31565) | Bengaluru | 2026-12-14 |
+| [The Hartford](https://www.asaitech.in/companies/the-hartford-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [IND Associate Engineer, Data](https://www.asaitech.in/jobs/7787ddc84b5010019e24c576cb980000/ind-associate-engineer-data?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-2 yrs) | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/India-GCC-Puppalaguda-Village/IND-Associate-Engineer--Data_R2627663) | Village | 2026-12-10 (reopened 2026-12-14) |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
 
@@ -83,11 +63,10 @@ Also called: AI Engineer, Machine Learning Engineer, Prompt Engineer, Founding A
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| Gilead Sciences | [Full Stack AI Engineer](https://www.asaitech.in/jobs/f003220a9f2f1002161734af1e4e0001/full-stack-ai-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (0+ yrs) | [Apply](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/India---Bengaluru/Full-Stack-AI-Engineer_R0057067-2) | Bengaluru | 2026-12-12 |
+| [CAI](https://www.asaitech.in/companies/cai-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [DevOps/MLOps Engineer](https://www.asaitech.in/jobs/86975ada23e4100090a9cb98a1810000/devops-mlops-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-2 yrs) | [Apply](https://cai.wd5.myworkdayjobs.com/Computer_Aid/job/India---Bengaluru/DevOps-MLOps-Engineer_R9129) | Bengaluru | 2026-12-14 |
+| [Verizon](https://www.asaitech.in/companies/verizon-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Engr II - AI Science](https://www.asaitech.in/jobs/a40ceb15db06100197f4b1ef91db0000/engr-ii-ai-science?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Bangalore-India/Engr-II---AI-Science_R-1104826) | Bengaluru | 2026-12-14 |
+| [Anblicks](https://www.asaitech.in/companies/anblicks-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Principal Engineer I - App Engg & AI](https://www.asaitech.in/jobs/anblicks_173069/principal-engineer-i-app-engg-ai?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://anblicks.keka.com/careers/jobdetails/173069) | Ahmedabad | 2026-12-13 |
 | [Qualcomm](https://www.asaitech.in/companies/qualcomm-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Engineer/Senior Engineer- ML Libraries/ARM](https://www.asaitech.in/jobs/446720181055/engineer-senior-engineer-ml-libraries-arm?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://careers.qualcomm.com/careers/job/446720181055) | Bengaluru | 2026-12-07 (reopened 2026-12-13) |
-| [Innodata](https://www.asaitech.in/companies/innodata-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Analyst - AI/LLM Practice](https://www.asaitech.in/jobs/a6aee8bc57de78/analyst-ai-llm-practice?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://innodata.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6aee8bc57de78) | Noida | 2026-11-07 (reopened 2026-12-12) |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore](https://www.asaitech.in/jobs/careers-ey-com_1449674533/consultant-tech-consulting-national-cns-tc-ai-and-data-bangalore?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1449674533/) | Bengaluru | 2026-10-21 (reopened 2026-12-11) |
-| Vendasta | [AI Activation Strategist (Client Management / Non-Engineering)](https://www.asaitech.in/jobs/vendasta_838/ai-activation-strategist-client-management-non-engineering?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://vendasta.bamboohr.com/careers/838) | Chennai | 2026-10-14 (reopened 2026-12-11) |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
 
@@ -97,10 +76,14 @@ Also called: Cloud Engineer, DevOps Engineer, Cloud Support Engineer, Azure DevO
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [Strategy](https://www.asaitech.in/companies/strategy-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Cloud Support Engineer I](https://www.asaitech.in/jobs/744000166877849/cloud-support-engineer-i?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://jobs.smartrecruiters.com/MicroStrategy1/744000166877849-cloud-support-engineer-i) | Pune | 2026-12-14 |
+| [Akamai](https://www.asaitech.in/companies/akamai-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Site Reliability Engineer II](https://www.asaitech.in/jobs/fa-extu-saasfaprod1-cx1_4773/site-reliability-engineer-ii?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4773) | India | 2026-12-14 |
+| [Applied Materials](https://www.asaitech.in/companies/applied-materials-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Software (Technical) Support Engineer](https://www.asaitech.in/jobs/5bf4b16175f1100088e1ca2808680000/software-technical-support-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-4 yrs) | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Software--Technical--Support-Engineer_R2635701) | Bengaluru | 2026-12-14 |
 | [Cisco](https://www.asaitech.in/companies/cisco-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Cloud Engineer](https://www.asaitech.in/jobs/c97f3229a86a1000257903a3a57e0000/cloud-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2029894-1) | Bengaluru | 2026-12-13 |
 | [EXL](https://www.asaitech.in/companies/exl-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Google Platform Engineer](https://www.asaitech.in/jobs/fa-ewjt-saasfaprod1-cx2_23673/associate-technical-support-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (0-2 yrs) | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23673) | Pune | 2026-12-12 |
+| [CrowdStrike](https://www.asaitech.in/companies/crowdstrike-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Engineer III - Cloud](https://www.asaitech.in/jobs/cb97988b7e7d1000c9877e44cd940000/engineer-ii-cloud?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Pune/Engineer-II---SRE_R29229) | Pune | 2026-11-13 (reopened 2026-12-14) |
+| [Oracle](https://www.asaitech.in/companies/oracle-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Core Infrastructure Engineer 2](https://www.asaitech.in/jobs/eeho-cx45001_348486/core-infrastructure-engineer-2?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348486) | Bengaluru | 2026-10-22 (reopened 2026-12-14) |
 | [Accenture](https://www.asaitech.in/companies/accenture-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Application Support Engineer - Change Management](https://www.asaitech.in/jobs/e636023ac6221001bf18cd6eeeaf0000/application-support-engineer-change-management?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Application-Support-Engineer_ATCI-5311519-S1938468) | Pune | 2026-03-25 (reopened 2026-12-12) |
-| [HCLTech](https://www.asaitech.in/companies/hcltech-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Platform Engineer II](https://www.asaitech.in/jobs/careers-hcltech-com_114421/platform-engineer-ii?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://careers.hcltech.com/job/Platform-Engineer-II/114421-en_US) | Bengaluru | 2026-10-22 (reopened 2026-12-12) |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
 
@@ -110,8 +93,8 @@ Also called: Security Engineer, Cyber Security Engineer, Ethical Hacker, IT Secu
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [Comcast](https://www.asaitech.in/companies/comcast-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Network Engineer 2](https://www.asaitech.in/jobs/7363660a399e100013d607c1d0c50000/network-engineer-2?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-5 yrs) | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/India---Chennai-Comcast-India-Engineering-Cent/Network-Engineer-2_R446870) | Chennai | 2026-12-12 |
-| [eInfochips](https://www.asaitech.in/companies/einfochips-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Engineer_ Cyber Security](https://www.asaitech.in/jobs/fd8a35c48c5b10008f45056150610000/associate-enginer-cyber-security?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://arrow.wd1.myworkdayjobs.com/ec/job/Ahmedabad-India/Associate-Enginer--Cyber-Security_R246412) | Ahmedabad | 2026-11-30 (reopened 2026-12-11) |
+| [PwC](https://www.asaitech.in/companies/pwc-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Managed Services - TDR POD-AI Security Engineer-Associate-Consult](https://www.asaitech.in/jobs/ee6c0e607d0c1006f893e48ffc6a0000/managed-services-tdr-pod-ai-security-engineer-associate-consult?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-4 yrs) | [Apply](https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore/Managed-Services---TDR-POD-AI-Security-Engineer-Associate-Consult_769467WD-1) | Bengaluru | 2026-10-23 (reopened 2026-12-14) |
+| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [T&T \| Cyber: D&R \| Consultant \| VAPT \| Bengaluru](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_61021144/t-t-cyber-d-r-consultant-vapt-bengaluru?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-4 yrs) | [Apply](https://southasiacareers.deloitte.com/job/Bengaluru-T&T-Cyber-D&R-Consultant-VAPT-Bengaluru/61021144/) | Bengaluru | 2026-10-27 (reopened 2026-12-14) |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
 
@@ -121,9 +104,14 @@ Also called: Quality Assurance Engineer, Test Automation Engineer, Test Analyst 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [Wipro](https://www.asaitech.in/companies/wipro-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [TEST ENGINEER L2 - Playwright](https://www.asaitech.in/jobs/careers-wipro-com_225302/test-engineer-l2-playwright?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-3 yrs) | [Apply](https://careers.wipro.com/job/TEST-ENGINEER-L2/225302-en_US) | Bengaluru | 2026-12-12 |
-| RM Education | [Consultant - QA Engineer](https://www.asaitech.in/jobs/rm_3905/consultant-qa-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1+ yrs) | [Apply](https://careers.rm.com/careers-home/jobs/3905) | Thiruvananthapuram | 2026-12-11 |
-| Cactus Communications | [Intern, Software Testing](https://www.asaitech.in/jobs/cactusglobal_3048/intern-software-testing?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Internship) | [Apply](https://jobs.cactusglobal.com/careers-home/jobs/3048) | India | 2026-12-11 |
+| [NICE](https://www.asaitech.in/companies/nice-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Automation Engineer](https://www.asaitech.in/jobs/5073377101/automation-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-4 yrs) | [Apply](https://boards.eu.greenhouse.io/nice/jobs/5073377101?gh_jid=5073377101) | Pune | 2026-12-14 |
+| [SAS](https://www.asaitech.in/companies/sas-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [SDET](https://www.asaitech.in/jobs/globalcareers-sas_49740/sdet?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-4 yrs) | [Apply](https://globalcareers-sas.icims.com/jobs/49740/sdet/job) | Pune | 2026-12-14 |
+| Accelya | [Engineer II - Quality Assurance](https://www.asaitech.in/jobs/2c500984614b1000bde600d66e2a0000/engineer-ii-quality-assurance?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://accelya.wd103.myworkdayjobs.com/Careers/job/India-Mumbai/Engineer-II---Quality-Assurance_JR102675) | Mumbai | 2026-12-14 |
+| Sterlite Power | [Shift Engineer - IGI - Quality Assurance](https://www.asaitech.in/jobs/careers-sterliteelectric-com_1371643066/shift-engineer-igi-quality-assurance?utm_source=github&utm_medium=list&utm_campaign=last-48h) (Entry level) | [Apply](https://careers.sterliteelectric.com/job/Haridwar-Shift-Engineer-IGI-Quality-Assurance/1371643066/) | Haridwar | 2026-12-14 |
+| [danaher](https://www.asaitech.in/companies/danaher-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Verification & Validation Engineer ( C# .NET, API - Test Automation)](https://www.asaitech.in/jobs/e703ce18352e100a307fadd2daad0000/verification-validation-engineer-c-net-api-test-automation?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Bangalore-Karnataka-India/Verification---Validation-Engineer---C--NET--API---Test-Automation-_R1318930) | Bengaluru | 2026-12-14 |
+| [PTC](https://www.asaitech.in/companies/ptc-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [QA Technical Lead](https://www.asaitech.in/jobs/e5311b7317df10000f7ffc3cf96c0000/qa-technical-lead?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-5 yrs) | [Apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Pune-India/QA-Technical-Lead_JR113104) | Pune | 2026-12-14 |
+| [PTC](https://www.asaitech.in/companies/ptc-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Senior QA Specialist](https://www.asaitech.in/jobs/e5311b7317df10000f45c5dd964f0000/senior-qa-specialist?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2-5 yrs) | [Apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Pune-India/Senior-QA-Specialist_JR112893) | Pune | 2026-12-14 |
+| [Bosch](https://www.asaitech.in/companies/bosch-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [System test Engineer Electrification](https://www.asaitech.in/jobs/744000166828218/system-test-engineer-electrification?utm_source=github&utm_medium=list&utm_campaign=last-48h) (1-5 yrs) | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166828218-system-test-engineer-electrification) | Coimbatore | 2026-12-13 |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)
 
@@ -134,7 +122,5 @@ Also called: Embedded Systems Engineer, VLSI Engineer, ASIC Design Engineer, ASI
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Qualcomm](https://www.asaitech.in/companies/qualcomm-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [RTL(PMIC) Design - Sr Engineer](https://www.asaitech.in/jobs/446722550254/rtl-pmic-design-sr-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://careers.qualcomm.com/careers/job/446722550254) | Bengaluru | 2026-12-08 (reopened 2026-12-12) |
-| [Qualcomm](https://www.asaitech.in/companies/qualcomm-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [Senior DFT Engineer](https://www.asaitech.in/jobs/446721134072/senior-dft-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://careers.qualcomm.com/careers/job/446721134072) | Noida | 2026-12-08 (reopened 2026-12-12) |
-| [Qualcomm](https://www.asaitech.in/companies/qualcomm-jobs?utm_source=github&utm_medium=list&utm_campaign=last-48h) | [SOC Design - Sr Engineer](https://www.asaitech.in/jobs/446722552788/soc-design-sr-engineer?utm_source=github&utm_medium=list&utm_campaign=last-48h) (2+ yrs) | [Apply](https://careers.qualcomm.com/careers/job/446722552788) | Bengaluru | 2026-12-08 (reopened 2026-12-12) |
 
 [Back to top](#new-in-the-last-48-hours-early-career-0-to-2-years)

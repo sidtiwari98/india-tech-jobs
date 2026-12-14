@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-13 13:08 UTC (2026-12-13 18:38 IST). Roles that close are removed at each run.
+- Generated 2026-12-14 07:05 UTC (2026-12-14 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -41,6 +41,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [eSparkBiz](https://www.asaitech.in/companies/esparkbiz-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Data Engineer (Q-4 -2026)](https://www.asaitech.in/jobs/10040000016295001/data-engineer-q-4-2026?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://esparkinfo.zohorecruit.in/jobs/Careers/10040000016295001) | Ahmedabad | 2026-12-14 |
 | [Anblicks](https://www.asaitech.in/companies/anblicks-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Sr. Data Engineer](https://www.asaitech.in/jobs/anblicks_171521/sr-data-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Senior) | [Apply](https://anblicks.keka.com/careers/jobdetails/171521) | Ahmedabad | 2026-12-02 |
 
 ### Machine Learning and AI
@@ -74,7 +75,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | [Amneal](https://www.asaitech.in/companies/amneal-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Assistant Manager, QA Validation](https://www.asaitech.in/jobs/hcfa-cx5001_9488/assistant-manager-qa-validation?utm_source=github&utm_medium=list&utm_campaign=by-city) (8-10 yrs) | [Apply](https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/9488) | Ahmedabad | 2026-12-09 |
 | [Amneal](https://www.asaitech.in/companies/amneal-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Assistant Manager, QA Environment Monitoring](https://www.asaitech.in/jobs/hcfa-cx5001_9486/assistant-manager-qa-environment-monitoring?utm_source=github&utm_medium=list&utm_campaign=by-city) (Senior) | [Apply](https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/9486) | Ahmedabad | 2026-12-09 |
 | [Amneal](https://www.asaitech.in/companies/amneal-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Executive, QA Environment Monitoring](https://www.asaitech.in/jobs/hcfa-cx5001_9485/executive-qa-environment-monitoring?utm_source=github&utm_medium=list&utm_campaign=by-city) (5-8 yrs) | [Apply](https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/9485) | Ahmedabad | 2026-12-09 |
-| [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [T&T \| Customer - CS&D \| Consultant \| UAT Tester with Contact Center](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_62209944/t-t-customer-cs-d-consultant-uat-tester-with-contact-center?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://southasiacareers.deloitte.com/job/Ahmedabad-T&T-Customer-CS&D-Consultant-UAT-Tester-with-Contact-Center/62209944/) | Ahmedabad | 2026-12-09 |
 | [Zydus Group](https://www.asaitech.in/companies/zydus-group-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Potent QA Section Head](https://www.asaitech.in/jobs/a6b17a670a6d75/potent-qa-section-head?utm_source=github&utm_medium=list&utm_campaign=by-city) (5+ yrs) | [Apply](https://zydusgroup.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b17a670a6d75) | Ahmedabad | 2026-12-08 |
 | [Larsen & Toubro](https://www.asaitech.in/companies/larsen-toubro-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Testing, Commissioning & Integrated Systems Manager / Lead](https://www.asaitech.in/jobs/larsentoubrocareers_LNT_-C-ISM-L_1945991/testing-commissioning-integrated-systems-manager-lead?utm_source=github&utm_medium=list&utm_campaign=by-city) (8-15 yrs) | [Apply](https://larsentoubrocareers.peoplestrong.com/job/detail/LNT_-C-ISM-L_1945991) | Ahmedabad | 2026-12-05 |
 | Conga | [Staff Quality Assurance Engineer](https://www.asaitech.in/jobs/5312755007/staff-quality-assurance-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (8-11 yrs) | [Apply](https://job-boards.greenhouse.io/conga/jobs/5312755007) | Ahmedabad | 2026-12-02 |
@@ -95,12 +95,17 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 ## 0 to 2 years
 
+### Machine Learning and AI
+
+| Company | Role (years asked) | Apply | Location | First posted |
+| --- | --- | --- | --- | --- |
+| [Anblicks](https://www.asaitech.in/companies/anblicks-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Principal Engineer I - App Engg & AI](https://www.asaitech.in/jobs/anblicks_173069/principal-engineer-i-app-engg-ai?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://anblicks.keka.com/careers/jobdetails/173069) | Ahmedabad | 2026-12-13 |
+
 ### Security Engineering
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Wipro](https://www.asaitech.in/companies/wipro-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [CYBER SECURITY ANALYST L2 - Checkpoint Firewalls and VPN](https://www.asaitech.in/jobs/careers-wipro-com_224456/cyber-security-analyst-l2-checkpoint-firewalls-and-vpn?utm_source=github&utm_medium=list&utm_campaign=by-city) (1-3 yrs) | [Apply](https://careers.wipro.com/job/CYBER-SECURITY-ANALYST-L2/224456-en_US) | Ahmedabad | 2026-12-08 |
-| [eInfochips](https://www.asaitech.in/companies/einfochips-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Engineer_ Cyber Security](https://www.asaitech.in/jobs/fd8a35c48c5b10008f45056150610000/associate-enginer-cyber-security?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://arrow.wd1.myworkdayjobs.com/ec/job/Ahmedabad-India/Associate-Enginer--Cyber-Security_R246412) | Ahmedabad | 2026-11-30 (reopened 2026-12-11) |
 
 ### Quality Engineering
 
