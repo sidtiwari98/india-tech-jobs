@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-16 07:35 UTC (2026-12-16 13:05 IST). Roles that close are removed at each run.
+- Generated 2026-12-16 07:37 UTC (2026-12-16 13:07 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -302,7 +302,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [FyerX](https://www.asaitech.in/companies/fyerx-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Full Stack Engineer – Node.js & React (AE Engineer)](https://www.asaitech.in/jobs/50429000020421605/senior-full-stack-engineer-node-js-react-ae-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-5 yrs) | [Apply](https://fyerx.zohorecruit.in/jobs/Careers/50429000020421605) | Chennai | 2026-12-14 |
-| [NCR](https://www.asaitech.in/companies/ncr-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Software Engineer II](https://www.asaitech.in/jobs/1ba2e6536f2a10019d115efaa2200000/software-engineer-ii?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-5 yrs) | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0158563) | Chennai | 2026-12-09 |
 | [UPS](https://www.asaitech.in/companies/ups-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Intermediate Applications Developer- C#](https://www.asaitech.in/jobs/jobs-ups-com_R26022684/intermediate-applications-developer-c?utm_source=github&utm_medium=list&utm_campaign=by-city) (2+ yrs) | [Apply](https://www.jobs-ups.com/imea/en/job/UPBUPSGLOBALR26022684EXTERNALENIMEA/Intermediate-Applications-Developer-C) | Chennai | 2026-12-09 |
 | CaratLane | [Senior Software Engineer - I](https://www.asaitech.in/jobs/a6a01aed911e35/senior-software-engineer-i?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-7 yrs) | [Apply](https://caratlane.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6a01aed911e35) | Chennai | 2026-10-15 (reopened 2026-12-10) |
 | [Accenture](https://www.asaitech.in/companies/accenture-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Application Developer - Workday Studio](https://www.asaitech.in/jobs/2f3bda67268a1001788d297716590000/application-developer-workday-studio?utm_source=github&utm_medium=list&utm_campaign=by-city) (2+ yrs) | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chennai/Application-Designer_ATCI-4982699-S1911822-1) | Chennai | 2026-05-19 (reopened 2026-12-10) |
