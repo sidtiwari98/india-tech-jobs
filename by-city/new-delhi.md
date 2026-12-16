@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-16 07:35 UTC (2026-12-16 13:05 IST). Roles that close are removed at each run.
+- Generated 2026-12-16 07:37 UTC (2026-12-16 13:07 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -42,7 +42,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](https://www.asaitech.in/jobs/careers-ey-com_1466584433/consultant-tech-consulting-national-cns-tc-ai-and-data-new-delhi?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584433/) | New Delhi | 2026-12-16 |
+| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Associate Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](https://www.asaitech.in/jobs/careers-ey-com_1466592733/associate-consultant-tech-consulting-national-cns-tc-ai-and-data-new-delhi?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://careers.ey.com/ey/job/New-Delhi-Associate-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466592733/) | New Delhi | 2026-12-16 |
 | Inc42 Media | [Founder's Office, Franchises - AI & Creators](https://www.asaitech.in/jobs/inc42_173175/founder-s-office-franchises-ai-creators?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://inc42.keka.com/careers/jobdetails/173175) | New Delhi | 2026-12-08 |
 | Aska Group | [Tech Lead - AI / ML - ATPL](https://www.asaitech.in/jobs/askagroup_98956/tech-lead-ai-ml-atpl?utm_source=github&utm_medium=list&utm_campaign=by-city) (10+ yrs) | [Apply](https://askagroup.keka.com/careers/jobdetails/98956) | New Delhi | 2026-12-03 |
 | [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead Artificial Intelligence Engineer ID87377](https://www.asaitech.in/jobs/248544000265600798/lead-artificial-intelligence-engineer-id87377?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000265600798) | New Delhi | 2026-11-17 (reopened 2026-12-16) |
@@ -115,7 +115,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - New Delhi](https://www.asaitech.in/jobs/careers-ey-com_1466128333/consultant-tech-consulting-national-cns-tc-cyber-security-new-delhi?utm_source=github&utm_medium=list&utm_campaign=by-city) (2+ yrs) | [Apply](https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-New-Delhi-Nati-110037/1466128333/) | New Delhi | 2026-12-15 |
 | [TechD Cybersecurity](https://www.asaitech.in/companies/techd-cybersecurity-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Security Analyst](https://www.asaitech.in/jobs/techdefencelabs_52347/security-analyst?utm_source=github&utm_medium=list&utm_campaign=by-city) (2+ yrs) | [Apply](https://techdefencelabs.keka.com/careers/jobdetails/52347) | New Delhi | 2026-12-09 |
 | [Deloitte](https://www.asaitech.in/companies/deloitte-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [T&T \| Cyber: D&R \| Consultant \| Incident Response & Handling \| Delhi](https://www.asaitech.in/jobs/southasiacareers-deloitte-com_60111744/t-t-cyber-d-r-consultant-incident-response-handling-delhi?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-4 yrs) | [Apply](https://southasiacareers.deloitte.com/job/Delhi-T&T-Cyber-D&R-Consultant-Incident-Response-&-Handling-Delhi/60111744/) | New Delhi | 2026-09-25 (reopened 2026-12-15) |
 

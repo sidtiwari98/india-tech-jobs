@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-16 07:35 UTC (2026-12-16 13:05 IST). Roles that close are removed at each run.
+- Generated 2026-12-16 07:37 UTC (2026-12-16 13:07 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -144,7 +144,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | [HCLTech](https://www.asaitech.in/companies/hcltech-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [SME - IT security](https://www.asaitech.in/jobs/careers-hcltech-com_200056/sme-it-security?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://careers.hcltech.com/job/SME-IT-security/200056-en_US) | Noida | 2026-11-30 (reopened 2026-12-15) |
 | [Ericsson](https://www.asaitech.in/companies/ericsson-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [IP Security Specialist - GSD](https://www.asaitech.in/jobs/563121775145290/ip-security-specialist-gsd?utm_source=github&utm_medium=list&utm_campaign=by-city) (8+ yrs) | [Apply](https://jobs.ericsson.com/careers/job/563121775145290) | Noida | 2026-10-28 (reopened 2026-12-10) |
 | [Ericsson](https://www.asaitech.in/companies/ericsson-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Engineer- IP](https://www.asaitech.in/jobs/563121777688928/senior-engineer-ip?utm_source=github&utm_medium=list&utm_campaign=by-city) (6-10 yrs) | [Apply](https://jobs.ericsson.com/careers/job/563121777688928) | Noida | 2026-11-30 (reopened 2026-12-08) |
-| [Ericsson](https://www.asaitech.in/companies/ericsson-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Engineer- IP](https://www.asaitech.in/jobs/563121777633710/engineer-ip?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-7 yrs) | [Apply](https://jobs.ericsson.com/careers/job/563121777633710) | Noida | 2026-11-23 (reopened 2026-12-02) |
 
 ### Quality Engineering
 
