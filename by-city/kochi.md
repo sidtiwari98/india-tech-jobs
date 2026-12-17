@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-16 07:37 UTC (2026-12-16 13:07 IST). Roles that close are removed at each run.
+- Generated 2026-12-17 07:05 UTC (2026-12-17 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -20,7 +20,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Golang Developer III - Software Engineering](https://www.asaitech.in/jobs/usource_69757/golang-developer-iii-software-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69757) | Kochi | 2026-12-11 |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Golang Developer](https://www.asaitech.in/jobs/usource_69744/golang-developer?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69744) | Kochi | 2026-12-10 |
 
 ### Full Stack Engineering
 
@@ -36,11 +35,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Associate III - Data Engineering](https://www.asaitech.in/jobs/usource_69937/associate-iii-data-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69937) | Kochi | 2026-12-16 |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Azure Databricks Data Architect](https://www.asaitech.in/jobs/usource_69648/azure-databricks-data-architect?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69648) | Kochi | 2026-12-09 |
-| [Arthur J. Gallagher & Co.](https://www.asaitech.in/companies/arthur-j-gallagher-co-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Data Engineer](https://www.asaitech.in/jobs/ajg_61776/data-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://jobs.ajg.com/careers-home/jobs/61776) | Kochi | 2026-12-02 |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Data Solutions Platform Specialist](https://www.asaitech.in/jobs/careers-ey-com_1463705633/data-solutions-platform-specialist?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://careers.ey.com/ey/job/Kochi-Data-Solutions-Platform-Specialist-KL-682303/1463705633/) | Kochi | 2026-12-07 (reopened 2026-12-14) |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Developer -Technical Lead -MS SQL - Databricks - Power Platform](https://www.asaitech.in/jobs/careers-ey-com_1460056233/senior-developer-technical-lead-ms-sql-databricks-power-platform?utm_source=github&utm_medium=list&utm_campaign=by-city) (Staff or Principal) | [Apply](https://careers.ey.com/ey/job/Kochi-Senior-Developer-Technical-Lead-MS-SQL-Databricks-Power-Platform-KL-682313/1460056233/) | Kochi | 2026-11-24 (reopened 2026-12-14) |
 
 ### Machine Learning and AI
 
@@ -58,18 +53,12 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | ZainTECH | [Solution Engineer I - Cloud](https://www.asaitech.in/jobs/5797468/solution-engineer-i-cloud?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://apply.workable.com/zaintech/j/91B5FC6925/) | Kochi | 2026-12-15 |
 | Redux | [INR 207 Senior Site Reliability Engineer](https://www.asaitech.in/jobs/38035000005658001/inr-207-senior-site-reliability-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-5 yrs) | [Apply](https://redux.zohorecruit.in/jobs/Careers/38035000005658001) | Kochi | 2026-12-10 |
 | [Sioniq](https://www.asaitech.in/companies/sioniq-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Associate Product Support Engineer (Fresher)](https://www.asaitech.in/jobs/sioniq_172640/associate-product-support-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://sioniq.keka.com/careers/jobdetails/172640) | Kochi | 2026-12-03 |
-| [EY](https://www.asaitech.in/companies/ey-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Platform Infrastructure DevSecOps Developer](https://www.asaitech.in/jobs/careers-ey-com_1447577233/platform-infrastructure-devsecops-developer?utm_source=github&utm_medium=list&utm_campaign=by-city) (5-7 yrs) | [Apply](https://careers.ey.com/ey/job/Kochi-Platform-Infrastructure-DevSecOps-Developer-KL-682303/1447577233/) | Kochi | 2026-10-14 (reopened 2026-12-15) |
-
-### Security Engineering
-
-| Company | Role (years asked) | Apply | Location | First posted |
-| --- | --- | --- | --- | --- |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Specialist II - Information Security (Cybersecurity & GRC)](https://www.asaitech.in/jobs/usource_69405/specialist-ii-information-security?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69405) | Kochi | 2026-12-03 |
 
 ### Quality Engineering
 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
+| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - Software Testing- Facets + Automation](https://www.asaitech.in/jobs/usource_69964/lead-i-software-testing-facets-automation?utm_source=github&utm_medium=list&utm_campaign=by-city) (10+ yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69964) | Kochi | 2026-12-16 |
 | Testing Mavens | [Test Engineer BI](https://www.asaitech.in/jobs/testingmavens_99535/test-engineer-bi?utm_source=github&utm_medium=list&utm_campaign=by-city) (4-6 yrs) | [Apply](https://testingmavens.keka.com/careers/jobdetails/99535) | Kochi | 2026-12-08 |
 | [Arthur J. Gallagher & Co.](https://www.asaitech.in/companies/arthur-j-gallagher-co-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead SQA Engineer](https://www.asaitech.in/jobs/ajg_62312/lead-sqa-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (8+ yrs) | [Apply](https://jobs.ajg.com/careers-home/jobs/62312) | Kochi | 2026-11-20 (reopened 2026-12-12) |
 
@@ -98,7 +87,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [IROV Technologies Private Limited](https://www.asaitech.in/companies/irov-technologies-private-limited-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [AI/ML Intern](https://www.asaitech.in/jobs/eyerov_174193/ai-ml-intern?utm_source=github&utm_medium=list&utm_campaign=by-city) (0-1 yrs) | [Apply](https://eyerov.keka.com/careers/jobdetails/174193) | Kochi | 2026-12-15 |
-| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - ML Engineering](https://www.asaitech.in/jobs/usource_69359/lead-i-ml-engineering?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69359) | Kochi | 2026-12-03 |
 
 ### DevOps and Cloud Engineering
 
@@ -111,6 +99,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead I - Software Testing](https://www.asaitech.in/jobs/usource_69580/lead-i-software-testing?utm_source=github&utm_medium=list&utm_campaign=by-city) (Entry level) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69580) | Kochi | 2026-12-08 |
+| [UST](https://www.asaitech.in/companies/ust-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Tester III - Software Testing- Facets + Automation](https://www.asaitech.in/jobs/usource_69536/tester-iii-software-testing-facets-automation?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-7 yrs) | [Apply](https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#detail/job/69536) | Kochi | 2026-12-08 |
 | D7 Networks | [QA Engineer](https://www.asaitech.in/jobs/133217000004194001/qa-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (2-3 yrs) | [Apply](https://d7networks.zohorecruit.in/jobs/Careers/133217000004194001) | Kochi | 2026-12-07 |
 
 ### Hardware and Embedded
@@ -118,4 +107,3 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [IROV Technologies Private Limited](https://www.asaitech.in/companies/irov-technologies-private-limited-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Hardware Engineer I (Electronics / PCB Design)](https://www.asaitech.in/jobs/eyerov_174053/hardware-engineer-i-electronics-pcb-design?utm_source=github&utm_medium=list&utm_campaign=by-city) (1-3 yrs) | [Apply](https://eyerov.keka.com/careers/jobdetails/174053) | Kochi | 2026-12-14 |
-| [IROV Technologies Private Limited](https://www.asaitech.in/companies/irov-technologies-private-limited-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Robotics and Firmware Intern](https://www.asaitech.in/jobs/eyerov_169440/robotics-and-firmware-intern?utm_source=github&utm_medium=list&utm_campaign=by-city) (Internship) | [Apply](https://eyerov.keka.com/careers/jobdetails/169440) | Kochi | 2026-11-07 (reopened 2026-12-03) |
