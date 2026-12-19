@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-19 05:31 UTC (2026-12-19 11:01 IST). Roles that close are removed at each run.
+- Generated 2026-12-19 07:05 UTC (2026-12-19 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -20,7 +20,6 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | InFynd | [Node.js Developer](https://www.asaitech.in/jobs/31500000007918145/node-js-developer?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://infynd.zohorecruit.in/jobs/Careers/31500000007918145) | Coimbatore | 2026-12-07 |
-| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Java Developer ID90127](https://www.asaitech.in/jobs/248544000266555956/senior-java-developer-id90127?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000266555956) | Coimbatore | 2026-12-01 (reopened 2026-12-18) |
 
 ### Frontend Engineering
 

@@ -7,7 +7,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 - First posted is the date the role first went up. A role that closed and came back says reopened, with both dates.
 - At most 5 roles per company in each role family and list.
 - Click a role to read it on ASAI: what the post asks for, when it first went up, how often it came back, and who to ask for a referral there. **Apply** goes straight to the company.
-- Generated 2026-12-19 05:31 UTC (2026-12-19 11:01 IST). Roles that close are removed at each run.
+- Generated 2026-12-19 07:05 UTC (2026-12-19 12:35 IST). Roles that close are removed at each run.
 - The brackets after a role show the years the post asks for. When the post states no years, they show its level instead (Senior, Entry level). Pay is not shown.
 - Want this list matched to your own resume? Upload it at [asaitech.in](https://www.asaitech.in/?utm_source=github&utm_medium=list&utm_campaign=by-city).
 
@@ -20,6 +20,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | Company | Role (years asked) | Apply | Location | First posted |
 | --- | --- | --- | --- | --- |
 | [Infocusp Innovations](https://www.asaitech.in/companies/infocusp-innovations-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Backend Engineer — GCP & DevOps](https://www.asaitech.in/jobs/218338000002136301/senior-backend-engineer-gcp-devops?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://infocusp.zohorecruit.in/jobs/Careers/218338000002136301) | Ahmedabad | 2026-12-09 |
+| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Java Developer ID90127](https://www.asaitech.in/jobs/248544000266560632/senior-java-developer-id90127?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000266560632) | Ahmedabad | 2026-12-01 (reopened 2026-12-19) |
 | [OPLinnovate](https://www.asaitech.in/companies/oplinnovate-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Software Engineer](https://www.asaitech.in/jobs/oplinnovate_1200526/software-engineer?utm_source=github&utm_medium=list&utm_campaign=by-city) (3+ yrs) | [Apply](https://career.oplinnovate.com/oplinnovate/jobview/software-engineer-ahmedabad-gujarat-india-2026102615162766) | Ahmedabad | 2026-10-26 (reopened 2026-12-14) |
 | [OPLinnovate](https://www.asaitech.in/companies/oplinnovate-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Software Engineer - IT](https://www.asaitech.in/jobs/oplinnovate_1182685/software-engineer-it?utm_source=github&utm_medium=list&utm_campaign=by-city) (3-5 yrs) | [Apply](https://career.oplinnovate.com/oplinnovate/jobview/software-engineer-it-ahmedabad-gujarat-india-2026092214213170) | Ahmedabad | 2026-09-22 (reopened 2026-12-14) |
 
@@ -35,6 +36,7 @@ The same roles as the role family pages, grouped here by city. Roles located in 
 | --- | --- | --- | --- | --- |
 | [Anblicks](https://www.asaitech.in/companies/anblicks-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Fullstack developer (Python+Next Js)](https://www.asaitech.in/jobs/anblicks_171523/fullstack-developer-python-next-js?utm_source=github&utm_medium=list&utm_campaign=by-city) (Mid level) | [Apply](https://anblicks.keka.com/careers/jobdetails/171523) | Ahmedabad | 2026-12-15 |
 | Solvios Technology | [MERN Stack Developer Lead](https://www.asaitech.in/jobs/744000166209366/mern-stack-developer-lead?utm_source=github&utm_medium=list&utm_campaign=by-city) (10+ yrs) | [Apply](https://jobs.smartrecruiters.com/SolviosTechnology1/744000166209366-mern-stack-developer-lead) | Ahmedabad | 2026-12-09 |
+| [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Lead Full Stack Engineer ID86301](https://www.asaitech.in/jobs/248544000265934701/lead-full-stack-engineer-id86301?utm_source=github&utm_medium=list&utm_campaign=by-city) (6+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000265934701) | Ahmedabad | 2026-11-23 (reopened 2026-12-19) |
 | [AgileEngine](https://www.asaitech.in/companies/agileengine-jobs?utm_source=github&utm_medium=list&utm_campaign=by-city) | [Senior Full Stack Engineer ID85606](https://www.asaitech.in/jobs/248544000265934677/senior-full-stack-engineer-id85606?utm_source=github&utm_medium=list&utm_campaign=by-city) (4+ yrs) | [Apply](https://agileengine.zohorecruit.com/jobs/Careers/248544000265934677) | Ahmedabad | 2026-11-23 (reopened 2026-12-19) |
 
 ### Data Engineering
